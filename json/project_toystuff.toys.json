@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Lego Castle",
+    "info": "Medieval fortress with knights and towers",
+    "category": "building",
+    "img_url": "https://example.com/lego-castle.jpg",
+    "price": 89
+  },
+  {
+    "name": "Magnetic Blocks",
+    "info": "Colorful magnetic building set",
+    "category": "building",
+    "img_url": "https://example.com/magnetic-blocks.jpg",
+    "price": 45
+  },
+  {
+    "name": "Wooden Train Set",
+    "info": "Classic wooden tracks and trains",
+    "category": "building",
+    "img_url": "https://example.com/train-set.jpg",
+    "price": 60
+  },
+  {
+    "name": "RC Helicopter",
+    "info": "Remote-controlled helicopter with LED lights",
+    "category": "flying",
+    "img_url": "https://example.com/rc-helicopter.jpg",
+    "price": 120
+  },
+  {
+    "name": "Drone Mini",
+    "info": "Compact drone with camera",
+    "category": "flying",
+    "img_url": "https://example.com/drone-mini.jpg",
+    "price": 150
+  },
+  {
+    "name": "Foam Glider",
+    "info": "Lightweight hand-thrown glider",
+    "category": "flying",
+    "img_url": "https://example.com/foam-glider.jpg",
+    "price": 25
+  },
+  {
+    "name": "Teddy Bear",
+    "info": "Soft plush bear with bow tie",
+    "category": "plush",
+    "img_url": "https://example.com/teddy-bear.jpg",
+    "price": 35
+  },
+  {
+    "name": "Stuffed Bunny",
+    "info": "Fluffy bunny with long ears",
+    "category": "plush",
+    "img_url": "https://example.com/stuffed-bunny.jpg",
+    "price": 30
+  },
+  {
+    "name": "Plush Dinosaur",
+    "info": "Green dino with soft spikes",
+    "category": "plush",
+    "img_url": "https://example.com/plush-dino.jpg",
+    "price": 40
+  },
+  {
+    "name": "Lego Spaceship",
+    "info": "Intergalactic building set",
+    "category": "building",
+    "img_url": "https://example.com/lego-spaceship.jpg",
+    "price": 99
+  },
+  {
+    "name": "Jet Flyer",
+    "info": "Battery-powered flying jet toy",
+    "category": "flying",
+    "img_url": "https://example.com/jet-flyer.jpg",
+    "price": 110
+  },
+  {
+    "name": "Plush Unicorn",
+    "info": "Rainbow-colored unicorn with glitter horn",
+    "category": "plush",
+    "img_url": "https://example.com/plush-unicorn.jpg",
+    "price": 38
+  }
+]
